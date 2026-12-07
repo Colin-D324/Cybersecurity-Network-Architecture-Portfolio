@@ -6,3 +6,4 @@ Cisco Packet Tracer,
  Networking fundamentals,
  IP adressing, and
  Network security
+ Building a HomeLab
