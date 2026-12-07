@@ -8,4 +8,4 @@
 - Understand terminals and shells.
 - Become familiar with the command line.
 
-## Conepts Studied
+## Concepts Studied
