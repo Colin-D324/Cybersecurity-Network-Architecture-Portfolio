@@ -1,5 +1,6 @@
 Project 1:
--This project will be one of the foundational stepping stones to me learning how to construct and operate a HomeLab System.
+-
+This project will be one of the foundational stepping stones to me learning how to construct and operate a HomeLab System.
 
 What I will learn:
 - Linux Command Lines.
