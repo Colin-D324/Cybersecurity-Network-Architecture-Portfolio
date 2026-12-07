@@ -8,4 +8,6 @@ What I will learn:
 - Basic Networking Commands.
 
 Goals:
--This will help me understand and become comfortable administering a Linux Enviroment.
+-
+This will help me understand and become comfortable administering a Linux Enviroment.
+
