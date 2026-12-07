@@ -1,3 +1,9 @@
-Learning Objectives
+# Part 1: Linux Foundations
 
-ssd
+## Learning Objectives
+
+- Understand what Linux is.
+- Understand Linux distributions.
+- Understand the Linux kernel.
+- Understand terminals and shells.
+- Become familiar with the command line.
