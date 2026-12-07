@@ -5,5 +5,5 @@ Documenting my journey into Cybersecurity, Network Engineering, and Security Arc
 Cisco Packet Tracer,
  Networking fundamentals,
  IP adressing, and
- Network security
+ Network security, and
  Building a HomeLab
