@@ -18,3 +18,16 @@
 
 What is a Kernel and how does it relate back to Linux?
 -  A kernel is a vital component of an operating system, it acts as a bridge which allows the hardware to communicate with the software. Without the kernel there would be nothing to manage system resources such as the CPU, memory, and peripheral devices. A complete and working operating systems needs this resource-managing core in addition to the tools and applications people use. If there is no kernel present there wouldn't be anything directing, limiting, and managing hardware resources and thus could result in a failure to perform a task. In the year of 1991 a Finnish student named Linus Torvalds began developing a new kernel as a personal project. This would later be deemed as the Linux Kernel but aside from that Linux was released under the GNU GPL in 1992. To reiterate when Linux was combined with the nearly complete GNU system it would form a completely free operating system referred to as GNU/Linux.
+
+
+
+
+
+
+
+
+
+
+
+## Sources
+- [Linux Journey] (https://labex.io/linuxjourney)
