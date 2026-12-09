@@ -2,11 +2,17 @@
 
 ## Learning Objectives
 
-- Understand what Linux is.
+- Understand what Linux is and its historical origins.
+- Understand the relationship between UNIX, GNU, and Linux.
+- Understand the purpose and functionality of the Linux kernel
 - Understand Linux distributions.
-- Understand the Linux kernel.
-- Understand terminals and shells.
-- Become familiar with the command line.
+- Become familiar with the Linux command line, terminals, and shells
+- Develop the ability to navigate and manipulate the Linux file system.
+- Understand basic text manipulation and terminal-based text editors.
+- Understand Linux users, groups, and account management.
+- Understand file permissions, ownership, and access control.
+- Understand Linux processes and how they are managed.
+- Understand Linux package management and software installation.
 
 ## Prior Knowledge
 
